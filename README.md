@@ -2,7 +2,7 @@
 
 Live activities in your MacBook’s notch, with a floating island for external displays. Hover over the notch for a closer look, or leave Ada in the background until something happens.
 
-**[Download Ada for Apple Silicon](https://github.com/fzorbozan/ada-releases/releases/latest/download/Ada-arm64.zip)** · [Release notes](https://github.com/fzorbozan/ada-releases/releases/latest)
+**[Download Ada for Apple Silicon](https://github.com/fzorbozan/ada/releases/latest/download/Ada-arm64.zip)** · [Release notes](https://github.com/fzorbozan/ada/releases/latest)
 
 Requires an Apple Silicon Mac and macOS 14 or later. Free to download and use.
 
@@ -25,7 +25,7 @@ Settings are available in English and Turkish. Open them from Ada’s menu bar i
 Paste this into an assistant that can work on your Mac.
 
 ```text
-Install Ada from https://github.com/fzorbozan/ada-releases/releases/latest.
+Install Ada from https://github.com/fzorbozan/ada/releases/latest.
 Check that this Mac has Apple Silicon and macOS 14 or later. Download Ada-arm64.zip
 and Ada-arm64.zip.sha256 from the same GitHub release. Verify the ZIP against the
 SHA-256 file before unpacking it. Move Ada.app to Applications, asking me before
@@ -40,6 +40,6 @@ Quit Ada, download the latest ZIP from the same link, and replace `Ada.app` in A
 
 I’m Furkan. I got tired of paying for apps that make the MacBook notch useful, so I built my own. Ada is a little side project I keep tinkering with, and you’re welcome to try it for free.
 
-If something goes wrong, tell me your Ada version, macOS version, Mac model, and what you were doing. [Report an issue](https://github.com/fzorbozan/ada-releases/issues)
+If something goes wrong, tell me your Ada version, macOS version, Mac model, and what you were doing. [Report an issue](https://github.com/fzorbozan/ada/issues)
 
 Ada uses `mediaremote-adapter` under the BSD 3-Clause License. Its license is in **Settings → About & Help**. [mediaremote-adapter](https://github.com/ungive/mediaremote-adapter)

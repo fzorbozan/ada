@@ -1,27 +1,91 @@
-# Ada
+<p align="center">
+  <img src="images/icon.png" width="84" alt="Ada app icon">
+</p>
 
-Ada brings music controls, a focus timer and live AI sessions to your MacBook’s notch. On displays without a notch, Ada appears as a floating island.
+<h1 align="center">Ada — Your MacBook notch, at work.</h1>
 
-**[Download Ada for Apple Silicon](https://github.com/fzorbozan/ada/releases/latest/download/Ada-arm64.zip)** · [Release notes](https://github.com/fzorbozan/ada/releases/latest) · [SHA-256](https://github.com/fzorbozan/ada/releases/latest/download/Ada-arm64.zip.sha256)
+<p align="center">
+  Follow your AI agents, control music and start a focus timer without switching apps.
+</p>
 
-Requires an Apple Silicon Mac and macOS 14 or later. Free to download and use.
+<p align="center">
+  <strong><a href="https://github.com/fzorbozan/ada/releases/latest/download/Ada-arm64.zip">Download Ada for Apple Silicon</a></strong><br>
+  <a href="#install">Install guide</a>
+  · <a href="https://github.com/fzorbozan/ada/releases/latest">Release notes</a>
+  · <a href="https://github.com/fzorbozan/ada/releases/latest/download/Ada-arm64.zip.sha256">SHA-256</a>
+  <br>
+  Free · macOS 14+ · English and Turkish
+</p>
 
-## Using the island
+![Ada at the top of a MacBook display, with a vinyl record above a live Codex task and its remaining quota](images/ada.png)
 
-- **Music.** Hover to see what’s playing, seek through a track or choose your Mac’s audio output. When Apple Music or Spotify is playing, click the cover in Ada for a vinyl record view. Ada remembers the layout you choose.
-- **Focus.** Click the idle notch to set a timer. The countdown sits beside your music. Click it to pause or add time, then take a five-minute break when you finish.
-- **AI sessions.** Set up Codex, Claude Code or Antigravity in **Settings → AI Agents**. See active tasks and approval requests as they happen. Hover over the idle island to check quota when available.
-- **System feedback.** See volume, brightness and battery changes. The optional brightness and media-key controls use macOS Accessibility permission.
+## Know when an agent needs you
 
-Swipe sideways with two fingers, drag with the mouse or right-click the expanded island to switch cards. Open Settings from Ada’s menu bar icon. Ada is available in English and Turkish.
+Start a refactor in **Codex**, run tests in **Claude Code** and work on another project in **Google Antigravity**. Ada counts the active sessions and names the project when a task finishes.
+
+<p align="center">
+  <img src="images/working.png" width="372" alt="The compact island shows three active sessions">
+  <img src="images/done.png" width="372" alt="Codex finished work on Atlas">
+</p>
+
+Hover to see each project, model and elapsed time. **Approval requests come first**, even when music is playing. In this example, Claude Code needs your approval on Studio. Review the request in Claude Code while Atlas and Orbit keep running.
+
+<p align="center">
+  <img src="images/sessions.png" width="372" alt="Claude is waiting for approval on Studio while Codex and Antigravity keep working">
+  <img src="images/quota.png" width="372" alt="Codex has 85% left in the five-hour window and 42% left this week, with both reset times shown">
+</p>
+
+**Return to a task.** When Ada can identify the desktop app, use the arrow next to the session to open it. For supported Codex sessions, the arrow takes you straight to the thread.
+
+**Check your quota.** With an agent enabled, hover over the idle island to see how much you have left and when it resets. You can refresh Codex manually. Claude Code shows quota when it provides that data. Antigravity doesn’t report quota to Ada.
+
+Under **Settings → AI Agents**, turn on low quota or replenishment alerts. Select **Enable local usage history** to review 7 or 30 days of quota changes on this Mac.
+
+### Connect an agent
+
+1. Open Ada from the menu bar, go to **Settings → AI Agents** and enable the provider.
+2. Choose **Install integration…** and review the changes. Ada backs up an existing configuration before adding its hooks.
+3. If Codex asks for approval, review Ada’s hooks in **Settings → Hooks** or run `/hooks` in the CLI. After approval, click **Refresh** in Ada and start a new task.
+
+<details>
+<summary><strong>What does Ada record?</strong></summary>
+
+Ada’s hooks use `/usr/bin/python3` to save local event details such as the session ID, project folder name, model, status, time and any reported quota. They don’t save prompts, replies or tool arguments.
+
+With current hooks, switching off a provider stops new events even when Ada is closed. Existing records stay on your Mac. You can remove the integration separately. If Ada shows **Check AI integration…**, choose **Reinstall integration…** and review the updated hooks.
+
+</details>
+
+## Music and Focus
+
+<p align="center">
+  <img src="images/music.png" width="372" alt="Now Playing with cover art, a timeline, playback controls and audio output">
+  <img src="images/focus.png" width="372" alt="Focus with 18 minutes and 31 seconds remaining and controls to add time, pause or end">
+</p>
+
+**Click the cover** while Apple Music or Spotify is playing to reveal the vinyl record. Ada remembers your choice. Browser video keeps the standard layout. Drag the timeline to seek, or choose an audio output to switch your Mac’s default device.
+
+**Click the idle notch** to set a timer for 1–60 minutes. The countdown stays visible beside your music. Click it to pause or add five minutes. When time is up, start a five-minute break if you like.
+
+To switch cards, swipe sideways with two fingers, drag with the mouse or right-click the expanded island. VoiceOver offers previous and next card actions.
+
+## Around your Mac
+
+<p align="center">
+  <img src="images/volume.png" width="372" alt="Volume at 64% in the floating island">
+  <img src="images/battery.png" width="372" alt="Ada shows that power is connected and the battery is charging at 74%">
+</p>
+
+See volume, brightness and charging changes at a glance. On a display without a notch, Ada floats near the top. In **Settings → Displays**, you can have live activities follow your pointer across screens.
 
 ## Install
 
-1. Download `Ada-arm64.zip` above and open it in Finder.
+1. [Download Ada for Apple Silicon](https://github.com/fzorbozan/ada/releases/latest/download/Ada-arm64.zip) and open `Ada-arm64.zip` in Finder.
 2. Move `Ada.app` to **Applications**, then double-click it. Look for Ada in the menu bar.
-3. If macOS blocks the first launch, open **System Settings → Privacy & Security**. If **Open Anyway** appears for Ada, select it and confirm. This build is ad hoc signed and hasn’t been notarized by Apple. [Apple’s instructions](https://support.apple.com/en-us/102445)
+3. Ada is ad hoc signed and hasn’t been notarized by Apple. If macOS blocks first launch, follow [Apple’s instructions](https://support.apple.com/en-us/102445). Choose **Open Anyway** for Ada in **System Settings → Privacy & Security** only if you trust the download.
 
-### Install with an AI assistant
+<details>
+<summary><strong>Install with an AI assistant</strong></summary>
 
 Paste this into an assistant that can work on your Mac.
 
@@ -33,14 +97,37 @@ SHA-256 file before unpacking it. Move Ada.app to Applications, asking me before
 replacing an existing copy. Let me handle any macOS security approval myself.
 ```
 
-## Update Ada
+</details>
 
-Quit Ada, download the latest ZIP from the same link, and replace `Ada.app` in Applications. Ada keeps its preferences. macOS may ask you to approve the new copy or grant Accessibility permission again.
+## Quick answers
+
+<details>
+<summary><strong>How do I update Ada?</strong></summary>
+
+Download the [latest release](https://github.com/fzorbozan/ada/releases/latest), quit Ada and replace `Ada.app` in Applications. Quitting ends any running focus timer. Your preferences stay in place. macOS may ask you to approve the new copy or grant Accessibility permission again.
+
+</details>
+
+<details>
+<summary><strong>Which permissions do I need?</strong></summary>
+
+Replacing the macOS volume and brightness indicators requires **Accessibility** access. To use the heart on supported Apple Music tracks, right-click the title or artist and choose **Enable Apple Music favorites…** when offered. macOS will ask for **Automation** permission.
+
+</details>
+
+<details>
+<summary><strong>Why isn’t my Claude conversation showing up?</strong></summary>
+
+Claude Code works in the CLI, supported IDE extensions and the **Code** tab of Claude Desktop. Regular chat tabs don’t send the events Ada uses.
+
+</details>
 
 ## Why I made it
 
 I’m Furkan. I got tired of paying for apps that make the MacBook notch useful, so I built my own. Ada is a little side project I keep tinkering with, and you’re welcome to try it for free.
 
-If something goes wrong, tell me your Ada version, macOS version, Mac model, and what you were doing. [Report an issue](https://github.com/fzorbozan/ada/issues)
+[Report an issue](https://github.com/fzorbozan/ada/issues) with your Ada version, macOS version, Mac model and what you were doing.
 
-Ada uses `mediaremote-adapter` under the BSD 3-Clause License. Its license is in **Settings → About & Help**. [mediaremote-adapter](https://github.com/ungive/mediaremote-adapter)
+_The images show Ada with sample projects, music and quota data._
+
+Ada uses [mediaremote-adapter](https://github.com/ungive/mediaremote-adapter) under the BSD 3-Clause License. Its license is in **Settings → About & Help**.

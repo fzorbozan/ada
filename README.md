@@ -1,18 +1,19 @@
 # Ada
 
-Live activities in your MacBook’s notch, with a floating island for external displays. Hover over the notch for a closer look, or leave Ada in the background until something happens.
+Ada brings music controls, a focus timer and live AI sessions to your MacBook’s notch. On displays without a notch, Ada appears as a floating island.
 
-**[Download Ada for Apple Silicon](https://github.com/fzorbozan/ada/releases/latest/download/Ada-arm64.zip)** · [Release notes](https://github.com/fzorbozan/ada/releases/latest)
+**[Download Ada for Apple Silicon](https://github.com/fzorbozan/ada/releases/latest/download/Ada-arm64.zip)** · [Release notes](https://github.com/fzorbozan/ada/releases/latest) · [SHA-256](https://github.com/fzorbozan/ada/releases/latest/download/Ada-arm64.zip.sha256)
 
 Requires an Apple Silicon Mac and macOS 14 or later. Free to download and use.
 
-## What Ada shows
+## Using the island
 
-- Now Playing with artwork, playback progress, and media controls.
-- Volume, brightness, and battery feedback. The optional brightness and media-key HUD uses macOS Accessibility permission.
-- Activity from Codex, Claude Code, and Antigravity after you set up their integrations in Ada.
+- **Music.** Hover to see what’s playing, seek through a track or choose your Mac’s audio output. When Apple Music or Spotify is playing, click the cover in Ada for a vinyl record view. Ada remembers the layout you choose.
+- **Focus.** Click the idle notch to set a timer. The countdown sits beside your music. Click it to pause or add time, then take a five-minute break when you finish.
+- **AI sessions.** Set up Codex, Claude Code or Antigravity in **Settings → AI Agents**. See active tasks and approval requests as they happen. Hover over the idle island to check quota when available.
+- **System feedback.** See volume, brightness and battery changes. The optional brightness and media-key controls use macOS Accessibility permission.
 
-Settings are available in English and Turkish. Open them from Ada’s menu bar icon.
+Swipe sideways with two fingers, drag with the mouse or right-click the expanded island to switch cards. Open Settings from Ada’s menu bar icon. Ada is available in English and Turkish.
 
 ## Install
 

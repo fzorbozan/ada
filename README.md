@@ -5,7 +5,7 @@
 <h1 align="center">Ada — Your MacBook notch, at work.</h1>
 
 <p align="center">
-  Follow your AI agents, control music and start a focus timer without switching apps.
+  Track AI conversations and quota, control playback and start a focus timer without switching apps.
 </p>
 
 <p align="center">
@@ -21,23 +21,23 @@
 
 ## Know when an agent needs you
 
-Start a refactor in **Codex**, run tests in **Claude Code** and work on another project in **Google Antigravity**. Ada counts the active sessions and names the project when a task finishes.
+Start a refactor in **Codex**, run tests in **Claude Code** and work on another project in **Google Antigravity**. Ada counts active sessions and names the project when a task finishes. Tasks that finish together share a notification.
 
 <p align="center">
   <img src="images/working.png" width="372" alt="The compact island shows three active sessions">
   <img src="images/done.png" width="372" alt="Codex finished work on Atlas">
 </p>
 
-Hover to see each project, model and elapsed time. **Approval requests come first**, even when music is playing. In this example, Claude Code needs your approval on Studio. Review the request in Claude Code while Atlas and Orbit keep running.
+Open the **AI** card to see sessions grouped by provider. Here, Claude Code is waiting for approval on Studio. Review the request in Claude Code while Atlas and Orbit keep running. A brief **Reviewing permission** message can also mean an automatic check is underway.
 
 <p align="center">
   <img src="images/sessions.png" width="372" alt="Claude is waiting for approval on Studio while Codex and Antigravity keep working">
-  <img src="images/quota.png" width="372" alt="Codex has 85% left in the five-hour window and 42% left this week, with both reset times shown">
+  <img src="images/quota.png" width="372" alt="Two Codex chats, Nightfall and Design review, below the five-hour and weekly quota details">
 </p>
 
-**Return to a task.** When Ada can identify the desktop app, use the arrow next to the session to open it. For supported Codex sessions, the arrow takes you straight to the thread.
+**Tell conversations apart.** When two Codex chats share a project, Ada shows their titles if available. Click a session to return to its desktop app when Ada can identify it. Supported Codex sessions open the matching thread.
 
-**Check your quota.** With an agent enabled, hover over the idle island to see how much you have left and when it resets. You can refresh Codex manually. Claude Code shows quota when it provides that data. Antigravity doesn’t report quota to Ada.
+**Check your quota.** Click a provider’s chevron to see your remaining limits and when they reset. With no tasks running, hover over the idle island to see available quota. You can refresh Codex manually. Claude Code shows quota when it provides that data. Antigravity doesn’t report quota to Ada.
 
 Under **Settings → AI Agents**, turn on low quota or replenishment alerts. Select **Enable local usage history** to review 7 or 30 days of quota changes on this Mac.
 
@@ -52,31 +52,51 @@ Under **Settings → AI Agents**, turn on low quota or replenishment alerts. Sel
 
 Ada’s hooks use `/usr/bin/python3` to save local event details such as the session ID, project folder name, model, status, time and any reported quota. They don’t save prompts, replies or tool arguments.
 
+While the AI card is visible, Ada looks up active conversation titles in the local Codex index. Ada doesn’t save those titles or show them in alerts. If there’s no match, you’ll see the project or provider name.
+
 With current hooks, switching off a provider stops new events even when Ada is closed. Existing records stay on your Mac. You can remove the integration separately. If Ada shows **Check AI integration…**, choose **Reinstall integration…** and review the updated hooks.
 
 </details>
 
-## Music and Focus
+## Music and video
+
+When a task finishes or Claude Code needs approval, a message appears below the open player. You can keep using the controls.
 
 <p align="center">
-  <img src="images/music.png" width="372" alt="Now Playing with cover art, a timeline, playback controls and audio output">
-  <img src="images/focus.png" width="372" alt="Focus with 18 minutes and 31 seconds remaining and controls to add time, pause or end">
+  <img src="images/music.png" width="372" alt="A Claude approval request for Studio appears below the music controls">
+  <img src="images/video.png" width="372" alt="Video player with buttons to go back or forward ten seconds">
 </p>
 
-**Click the cover** while Apple Music or Spotify is playing to reveal the vinyl record. Ada remembers your choice. Browser video keeps the standard layout. Drag the timeline to seek, or choose an audio output to switch your Mac’s default device.
+**Click the cover** in Ada while Apple Music or Spotify is playing to reveal the vinyl record. It coasts to a stop when you pause. Ada remembers your layout. Hover over a long title to read the rest, or click the title to return to the player.
+
+**Skip ten seconds** in either direction on supported videos. These buttons appear when the player supports seeking and has no previous or next track controls. You can also drag the timeline or switch your Mac’s default audio output.
+
+## Focus
 
 **Click the idle notch** to set a timer for 1–60 minutes. The countdown stays visible beside your music. Click it to pause or add five minutes. When time is up, start a five-minute break if you like.
 
-To switch cards, swipe sideways with two fingers, drag with the mouse or right-click the expanded island. VoiceOver offers previous and next card actions.
+<p align="center">
+  <img src="images/timer.png" width="372" alt="Set a 25-minute focus timer with the dial or choose a preset">
+  <img src="images/focus.png" width="372" alt="Focus with 18 minutes and 31 seconds remaining and controls to add time, pause or end">
+</p>
+
+To switch between playback, AI and Focus, swipe sideways with two fingers, drag with the mouse or right-click the expanded island. VoiceOver offers previous and next card actions.
 
 ## Around your Mac
 
+Two lights mark the island while it’s idle. Turn them off in **Settings → Appearance → Idle edge lights**. On a display without a notch, Ada floats near the top. In **Settings → Displays**, you can have live activities follow your pointer across screens.
+
 <p align="center">
-  <img src="images/volume.png" width="372" alt="Volume at 64% in the floating island">
-  <img src="images/battery.png" width="372" alt="Ada shows that power is connected and the battery is charging at 74%">
+  <img src="images/idle.png" width="372" alt="Two narrow reflections at the edges of the idle MacBook notch">
+  <img src="images/compact.png" width="372" alt="A floating island shows album art and 18 minutes 31 seconds left in Focus">
 </p>
 
-See volume, brightness and charging changes at a glance. On a display without a notch, Ada floats near the top. In **Settings → Displays**, you can have live activities follow your pointer across screens.
+See volume, brightness and charging changes at a glance. The volume icon follows your audio output when macOS identifies it.
+
+<p align="center">
+  <img src="images/volume.png" width="372" alt="AirPods Pro volume at 64% in the floating island">
+  <img src="images/battery.png" width="372" alt="Ada shows that power is connected and the battery is charging at 74%">
+</p>
 
 ## Install
 
@@ -105,6 +125,8 @@ replacing an existing copy. Let me handle any macOS security approval myself.
 <summary><strong>How do I update Ada?</strong></summary>
 
 Download the [latest release](https://github.com/fzorbozan/ada/releases/latest), quit Ada and replace `Ada.app` in Applications. Quitting ends any running focus timer. Your preferences stay in place. macOS may ask you to approve the new copy or grant Accessibility permission again.
+
+Upgrading from 0.4.0? In **Settings → AI Agents**, reinstall any integration marked **Reinstall required** to get the latest approval events and filter out recognized Codex memory jobs. Review any new hook prompts in Codex.
 
 </details>
 

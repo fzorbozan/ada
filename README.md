@@ -16,22 +16,14 @@ You can leave a few agents running and get back to your editor. Your MacBook’s
   · <a href="https://github.com/fzorbozan/ada/releases/latest/download/Ada-arm64.zip.sha256">SHA-256</a>
 </p>
 
-## Example sessions
-
-I used sample data for these screenshots. The first shows three projects. The second shows two chats in one project.
-
 <p align="center">
-  <img src="images/sessions.png" width="372" alt="Example sessions in three sample folders. Claude is waiting for approval, Codex and Antigravity are working.">
-  <img src="images/quota.png" width="372" alt="Two example Codex chats called Refactor and Tests, with sample quota and reset times">
+  <img src="images/sessions.png" width="372" alt="Claude waiting for approval while Codex and Antigravity work on other projects">
+  <img src="images/quota.png" width="372" alt="Two Codex chats, Fix login and Write tests, with remaining quota and reset times">
 </p>
 
-`sample-site`, `sample-app` and `sample-docs` are folder names. Claude is waiting for approval in `sample-site` while the other two agents keep working.
-
-**Refactor** and **Tests** are example Codex chat titles. The percentages and reset times are sample values too.
-
 <p align="center">
-  <img src="images/working.png" width="372" alt="Example of three active sessions on a display without a notch">
-  <img src="images/done.png" width="372" alt="Example notification when Codex finishes in the sample-app folder">
+  <img src="images/working.png" width="372" alt="Three active sessions on a display without a notch">
+  <img src="images/done.png" width="372" alt="Codex finished working on Web app">
 </p>
 
 The **3** is the number of active sessions. Tasks that finish together share one notification.
@@ -81,15 +73,15 @@ Using a custom `CODEX_HOME`? Start Ada and Codex with the same absolute path. Ad
 
 ## Music and video
 
-In this example, you can see Codex working on `sample-app` just below the player. Claude’s approval requests appear in the same spot.
+You’ll see the project name and Codex status below the player. Claude’s approval requests appear in the same spot.
 
-![Ada’s vinyl player with a sample song and an example Codex session in sample-app](images/ada.png)
+![Ada’s vinyl player with a Codex session below the controls](images/ada.png)
 
 If you use Apple Music or Spotify, click the cover in Ada to switch to vinyl. The record coasts to a stop when you pause. Ada remembers your choice.
 
 <p align="center">
-  <img src="images/music.png" width="372" alt="Sample song with a Claude approval notice for the sample-site folder">
-  <img src="images/video.png" width="372" alt="Sample video with ten-second skip buttons">
+  <img src="images/music.png" width="372" alt="Music player with a Claude approval request for Landing page">
+  <img src="images/video.png" width="372" alt="Video player with ten-second skip buttons">
 </p>
 
 Click the title to go back to the player, or hover to read a long title. You can also drag the timeline or switch audio outputs. On videos that support seeking but have no track buttons, you can skip ten seconds either way.
@@ -126,8 +118,8 @@ You can turn off the lights in **Settings → Appearance → Idle edge lights**.
 Ada also shows volume, brightness and charging changes. The volume icon matches your audio output when macOS can identify it.
 
 <p align="center">
-  <img src="images/volume.png" width="372" alt="Example volume indicator for AirPods Pro at 64%">
-  <img src="images/battery.png" width="372" alt="Example charging notice with the battery at 74%">
+  <img src="images/volume.png" width="372" alt="Volume indicator for AirPods Pro at 64%">
+  <img src="images/battery.png" width="372" alt="Charging notice with the battery at 74%">
 </p>
 
 ## Install

@@ -2,11 +2,17 @@
   <img src="images/icon.png" width="84" alt="Ada app icon">
 </p>
 
-<h1 align="center">Ada — Your MacBook notch, at work.</h1>
+<h1 align="center">Ada — Your coding agents at a glance</h1>
 
 <p align="center">
-  Track AI conversations and quota, control playback and start a focus timer without switching apps.
+  A live view of your AI coding sessions in the MacBook notch.
 </p>
+
+## Who is Ada for?
+
+Ada is for developers and indie makers who code with **Codex**, **Claude Code** or **Google Antigravity**. While you review a diff, a glance at the notch tells you which agents are still working, which task just finished and when a request needs your attention.
+
+Running several agents in parallel? Open the **AI** card to find the right conversation and check remaining quota where available. Review approvals in the agent’s own app.
 
 <p align="center">
   <strong><a href="https://github.com/fzorbozan/ada/releases/latest/download/Ada-arm64.zip">Download Ada for Apple Silicon</a></strong><br>
@@ -21,7 +27,7 @@
 
 ## Know when an agent needs you
 
-Start a refactor in **Codex**, run tests in **Claude Code** and work on another project in **Google Antigravity**. Ada counts active sessions and names the project when a task finishes. Tasks that finish together share a notification.
+When a task starts, the ring spins up and settles into a steady rhythm over three seconds. Ada counts active sessions and names the project when a task finishes. Tasks that finish together share a notification.
 
 <p align="center">
   <img src="images/working.png" width="372" alt="The compact island shows three active sessions">
@@ -37,14 +43,14 @@ Open the **AI** card to see sessions grouped by provider. Here, Claude Code is w
 
 **Tell conversations apart.** When two Codex chats share a project, Ada shows their titles if available. Click a session to return to its desktop app when Ada can identify it. Supported Codex sessions open the matching thread.
 
-**Check your quota.** Click a provider’s chevron to see your remaining limits and when they reset. With no tasks running, hover over the idle island to see available quota. You can refresh Codex manually. Claude Code shows quota when it provides that data. Antigravity doesn’t report quota to Ada.
+**Check your quota.** Click a provider’s chevron to see remaining limits and reset times. From the idle notch, hover to open Horizon, then swipe to AI when available. You can refresh Codex manually. Claude Code shows quota when it provides that data. Antigravity doesn’t report quota to Ada.
 
 Under **Settings → AI Agents**, turn on low quota or replenishment alerts. Select **Enable local usage history** to review 7 or 30 days of quota changes on this Mac.
 
 ### Connect an agent
 
-1. Open Ada from the menu bar, go to **Settings → AI Agents** and enable the provider.
-2. Choose **Install integration…** and review the changes. Ada backs up an existing configuration before adding its hooks.
+1. Open Ada from the menu bar and go to **Settings → AI Agents**. New providers start off. Enable the ones you want to follow.
+2. Choose **Install integration…** and review the changes. Ada makes a private backup of an existing configuration and checks that the file still matches your preview before writing.
 3. If Codex asks for approval, review Ada’s hooks in **Settings → Hooks** or run `/hooks` in the CLI. After approval, click **Refresh** in Ada and start a new task.
 
 <details>
@@ -54,7 +60,9 @@ Ada’s hooks use `/usr/bin/python3` to save local event details such as the ses
 
 While the AI card is visible, Ada looks up active conversation titles in the local Codex index. Ada doesn’t save those titles or show them in alerts. If there’s no match, you’ll see the project or provider name.
 
-With current hooks, switching off a provider stops new events even when Ada is closed. Existing records stay on your Mac. You can remove the integration separately. If Ada shows **Check AI integration…**, choose **Reinstall integration…** and review the updated hooks.
+With current hooks, switching off a provider stops new events even when Ada is closed. The new event file stops accepting events at 1 MiB until Ada can reclaim space. Older files, backups and optional quota history are separate. Disabling a provider leaves its files in place. You can remove the integration separately.
+
+If you use a custom `CODEX_HOME`, launch Ada and Codex with the same absolute directory. Ada ignores Codex events from other profiles. After switching profiles, relaunch Ada and check your integration and consent settings.
 
 </details>
 
@@ -71,6 +79,15 @@ When a task finishes or Claude Code needs approval, a message appears below the 
 
 **Skip ten seconds** in either direction on supported videos. These buttons appear when the player supports seeking and has no previous or next track controls. You can also drag the timeline or switch your Mac’s default audio output.
 
+## Horizon
+
+Hover over the idle notch to see your local time and date. Move the pointer along the timeline in five-minute steps to see how long until a meeting and watch the light change over the lake. Move off the timeline to return to now. VoiceOver can adjust the time preview too.
+
+<p align="center">
+  <img src="images/horizon.png" width="372" alt="Horizon at 9:41 AM with sunlight on the lake beneath the notch">
+  <img src="images/dusk.png" width="372" alt="Horizon at 7:15 PM with a crescent moon on a display without a notch">
+</p>
+
 ## Focus
 
 **Click the idle notch** to set a timer for 1–60 minutes. The countdown stays visible beside your music. Click it to pause or add five minutes. When time is up, start a five-minute break if you like.
@@ -84,10 +101,12 @@ To switch between playback, AI and Focus, swipe sideways with two fingers, drag 
 
 ## Around your Mac
 
-Two lights mark the island while it’s idle. Turn them off in **Settings → Appearance → Idle edge lights**. On a display without a notch, Ada floats near the top. In **Settings → Displays**, you can have live activities follow your pointer across screens.
+Two lights trace the lower corners of the idle notch. Turn them off in **Settings → Appearance → Idle edge lights**. On a display without a notch, Ada floats near the top. In **Settings → Displays**, you can have live activities follow your pointer across screens.
+
+**Keeping your Mac awake during a long build?** A coffee cup can appear when your own `caffeinate` command has prevented the Mac or display from sleeping while idle for at least three seconds. The cup is a status indicator. It leaves sleep settings alone and gives way to other activities when space is tight.
 
 <p align="center">
-  <img src="images/idle.png" width="372" alt="Two narrow reflections at the edges of the idle MacBook notch">
+  <img src="images/idle.png" width="372" alt="Curved lights frame the idle notch with a small coffee cup on the right">
   <img src="images/compact.png" width="372" alt="A floating island shows album art and 18 minutes 31 seconds left in Focus">
 </p>
 
@@ -124,16 +143,16 @@ replacing an existing copy. Let me handle any macOS security approval myself.
 <details>
 <summary><strong>How do I update Ada?</strong></summary>
 
-Download the [latest release](https://github.com/fzorbozan/ada/releases/latest), quit Ada and replace `Ada.app` in Applications. Quitting ends any running focus timer. Your preferences stay in place. macOS may ask you to approve the new copy or grant Accessibility permission again.
+Download the [latest release](https://github.com/fzorbozan/ada/releases/latest), quit Ada and replace `Ada.app` in Applications. Quitting ends any running focus timer. macOS may ask you to approve the new copy or grant Accessibility permission again.
 
-Upgrading from 0.4.0? In **Settings → AI Agents**, reinstall any integration marked **Reinstall required** to get the latest approval events and filter out recognized Codex memory jobs. Review any new hook prompts in Codex.
+Upgrading from 0.5.0 or earlier? Check **Settings → AI Agents**. Confirm which providers you want enabled. A separate copy of an old hook needs **Reinstall integration…** to receive the new protections. Review the proposed changes and any new hook prompts in Codex. Older Codex events without a matching profile are ignored.
 
 </details>
 
 <details>
 <summary><strong>Which permissions do I need?</strong></summary>
 
-Replacing the macOS volume and brightness indicators requires **Accessibility** access. To use the heart on supported Apple Music tracks, right-click the title or artist and choose **Enable Apple Music favorites…** when offered. macOS will ask for **Automation** permission.
+With **Accessibility** access, Ada can replace the macOS volume and brightness indicators and check whether the focused window is full screen. Music and volume feedback work without this permission. To use the heart on supported Apple Music tracks, right-click the title or artist and choose **Enable Apple Music favorites…** when offered. macOS will ask for **Automation** permission.
 
 </details>
 

@@ -88,14 +88,14 @@ Click the title to go back to the player, or hover to read a long title. You can
 
 ## Horizon and Focus
 
-Hover over the idle notch to open **Horizon**. Try pointing at 6 PM on the timeline. The light over the lake changes and the clock shows the time difference. Move off the timeline to return to the clock.
+Hover over the idle notch to open **Horizon**. Press and drag along the timeline to see the lake at a different time of day. The clock shows how far that time is from now. Let go to return to the current time.
 
 <p align="center">
   <img src="images/horizon.png" width="372" alt="Horizon under the MacBook notch at 9:41 AM">
   <img src="images/dusk.png" width="372" alt="Horizon on a display without a notch at 7:15 PM">
 </p>
 
-Click the idle notch to open **Focus**. Set a timer for 1 to 60 minutes. You can pause it, add five minutes or take a five-minute break when it ends. You can see the countdown next to your album art.
+Click the idle notch to open **Focus**. Pick a preset or drag the dial to set a timer for 1 to 60 minutes. You can pause it, add five minutes or take a five-minute break when it ends. The countdown also appears next to your album art.
 
 <p align="center">
   <img src="images/timer.png" width="372" alt="Setting a 25-minute Focus timer">
@@ -113,7 +113,9 @@ If you run `caffeinate` to keep your Mac or display awake, you might spot a litt
   <img src="images/compact.png" width="372" alt="Album art and the Focus countdown on a display without a notch">
 </p>
 
-You can turn off the lights in **Settings → Appearance → Idle edge lights**. On screens without a notch, Ada floats near the top. In **Settings → Displays**, you can have it follow your pointer between screens.
+After 30 seconds of inactivity, the lights can pulse once when you move the pointer. Reduce Motion skips the pulse. To turn the lights off, go to **Settings → Appearance → Idle edge lights**.
+
+On screens without a notch, Ada floats near the top. In **Settings → Displays**, you can have it follow your pointer between screens or hide it in full-screen apps. You can search Settings in English or Turkish, whichever language Ada is using.
 
 Ada also shows volume, brightness and charging changes. The volume icon matches your audio output when macOS can identify it.
 
